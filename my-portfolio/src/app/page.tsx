@@ -1,0 +1,22 @@
+// src/app/page.tsx
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import ProjectsSection from "@/components/ProjectsSection";
+import AboutSection from "@/components/AboutSection";
+import ContactSection from "@/components/ContactSection";
+import Footer from "@/components/Footer"; // optional
+
+export default function Home() {
+	return (
+		<>
+			<Navbar />
+			<main>
+				<HeroSection />
+				<ProjectsSection />
+				<AboutSection />
+				<ContactSection />
+				<Footer />
+			</main>
+		</>
+	);
+}
